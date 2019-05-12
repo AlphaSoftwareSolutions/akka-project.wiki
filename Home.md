@@ -13,3 +13,8 @@ when they have finished they go to the shopping card and starts the checkout pro
 which consists in selecting a delivery address and
 at the end they get an order id.
 
+
+
+
+
+
