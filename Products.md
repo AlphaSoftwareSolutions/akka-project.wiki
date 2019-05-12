@@ -8,19 +8,7 @@ Then you can register a new User through calling the POST Method in Postman
 
 With the Post Request you have to send an Json formatted user in the Format
 
-`
-{
-    "id": "example@gmail.com",
-    "name": "John",
-	"surname": "Doe",
-	"pwd" : "p4ssw0rd",
-    "adresses": [
-    		
-    			{"id": 1, "street": "Musterstraße 212","postcode": 80995, "city": "Munich"},
-    			{"id": 2, "street": "Mustermannstraße. 146a","postcode": 80935, "city": "Munich"}
-    		
-		
-    ],
-	"bankAccount": "DE34598437943857983457984797"
 
-}`
+
+
+
