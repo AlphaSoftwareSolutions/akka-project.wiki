@@ -14,7 +14,7 @@ which consists in selecting a delivery address and
 at the end they get an order id.
 
 
-
+please go to [Routes Site to check the functionality of the shopping system](/routes)
 
 
 
