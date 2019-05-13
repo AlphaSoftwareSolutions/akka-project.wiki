@@ -37,7 +37,12 @@ addProduct
 	             "itemsLeft" : 50
           }
 
-Then you can register a new User through calling the POST Method in Postman
+UserAuthentication
+GET [http://localhost:8083/secured](http://localhost:8083/secured)
+PostMan Tab Authorization Username and Password must be provided after you register!!!
+
+getProductsintheBasket
+POST [http://localhost:8083/secured/basketActor](http://localhost:8083/secured/basketActor)
 
 [http://localhost:8083/registerUser](http://localhost:8083/registerUser)
 
