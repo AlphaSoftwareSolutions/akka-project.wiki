@@ -41,13 +41,34 @@ UserAuthentication
 GET [http://localhost:8083/secured](http://localhost:8083/secured)
 PostMan Tab Authorization Username and Password must be provided after you register!!!
 
-getProductsintheBasket
-POST [http://localhost:8083/secured/basketActor](http://localhost:8083/secured/basketActor)
+getProductsIntheBasket
+GET[http://localhost:8083/secured/basketActor](http://localhost:8083/secured/basketActor)
 
-[http://localhost:8083/registerUser](http://localhost:8083/registerUser)
 
-With the Post Request you have to send an Json formatted user in the Format
 
+POST Add Products to the Basket by Providing an Product-ID from the Products Page
+ POST [http://localhost:8083/secured/addToBasket/1](http://localhost:8083/secured/addToBasket/1)
+
+GET a List of available deliveryadresses
+[http://localhost:8083/secured/selectDeliveryAdress](http://localhost:8083/secured/selectDeliveryAdress)
+
+You can add a new delivery Adress
+POST [http://localhost:8083/secured/addDeliveryAdress](http://localhost:8083/secured/addDeliveryAdress)
+
+JSON
+                   {"id": 1, 
+                    "street": "Musterstraße 212",
+                    "postcode": 80995, 
+                     "city": "Munich"}
+
+
+
+Get logged in User Info
+[http://localhost:8083/secured/userInfo](http://localhost:8083/secured/userInfo)
+
+Finally you can choose the DeliveryAdress-ID and call to finally checkout and get your Order-ID
+
+POST [http://localhost:8083/secured/paid/1](http://localhost:8083/secured/paid/1)
 
 
 
