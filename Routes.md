@@ -23,6 +23,19 @@ GET [http://localhost:8083/products](http://localhost:8083/products)
 GetProduct by ID
 GET [http://localhost:8083/products/1](http://localhost:8083/products/1)
 
+addProduct
+[http://localhost:8083/products/add](http://localhost:8083/products/add)
+
+         {
+                     "id": 10,
+                     "name": "Test Product",
+                     "price": {
+                     "number": 1299.99,
+                     "currency": "EUR"
+         },
+	             "description": "Dummy Product for testing Purposes",
+	             "itemsLeft" : 50
+          }
 
 Then you can register a new User through calling the POST Method in Postman
 
